@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AdstirAds",
-            url: "https://dl.ad-stir.com/sdk/spm/2.17.7/AdstirAds.xcframework.zip",
-            checksum: "b50e4af72d09813f004f33a381bd222c44d1b38c29d6dfcce3188a73c6a30b68"
+            url: "https://dl.ad-stir.com/sdk/spm/2.17.8/AdstirAds.xcframework.zip",
+            checksum: "eea4016f71a8591c11f33c4a545cb78beb13172e16fac8b33638e9c888bd2a57"
         ),
     ]
 )
